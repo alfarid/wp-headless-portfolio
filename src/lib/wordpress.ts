@@ -129,7 +129,7 @@ export const MOCK_PROJECTS: Project[] = [
     id: "mock-1",
     name: "Sagas Security",
     description:
-      "Website profil perusahaan penyedia layanan keamanan fisik & siber. Membantu meningkatkan kepercayaan calon klien korporat.\n\nHasil: [Hasil terukur, contoh: Kredibilitas bisnis meningkat di mata klien B2B]",
+      "Website profil perusahaan penyedia layanan keamanan fisik & siber. Membantu meningkatkan kepercayaan calon klien korporat.",
     techStack: "WordPress, Custom Theme, Responsive CSS",
     image: "/sagas.png",
     category: "Company Profile",
@@ -139,7 +139,7 @@ export const MOCK_PROJECTS: Project[] = [
     id: "mock-2",
     name: "Akademi Inspiradzi",
     description:
-      "Platform e-learning LMS untuk menjual kursus online, mengunggah materi video, kuis, dan menerbitkan sertifikat otomatis.\n\nHasil: [Hasil terukur, contoh: Otomatisasi pendaftaran & ujian kelas online]",
+      "Platform e-learning LMS untuk menjual kursus online, mengunggah materi video, kuis, dan menerbitkan sertifikat otomatis.",
     techStack: "WordPress, LearnDash LMS, WooCommerce",
     image: "/AI.png",
     category: "E-Learning LMS",
@@ -149,7 +149,7 @@ export const MOCK_PROJECTS: Project[] = [
     id: "mock-3",
     name: "DigitalBrain - Share Konten",
     description:
-      "Landing page promosi program rujukan digital untuk mengkonversi pembaca menjadi pendaftar campaign.\n\nHasil: [Hasil terukur, contoh: Konversi penawaran meningkat [X]%]",
+      "Landing page promosi program rujukan digital untuk mengkonversi pembaca menjadi pendaftar campaign.",
     techStack: "Elementor, Mobile Friendly, Form Opt-in",
     image: "/share-konten.png",
     category: "Landing Page",
@@ -159,7 +159,7 @@ export const MOCK_PROJECTS: Project[] = [
     id: "mock-4",
     name: "DigitalBrain - Hewan Ternak",
     description:
-      "Landing page edukatif produk nutrisi hewan ternak dengan penyusunan informasi produk yang mudah dipahami.\n\nHasil: [Hasil terukur, contoh: Pemahaman calon pembeli terhadap produk meningkat]",
+      "Landing page edukatif produk nutrisi hewan ternak dengan penyusunan informasi produk yang mudah dipahami.",
     techStack: "Elementor, Custom Layout, Responsive",
     image: "/hewan-ternak.png",
     category: "Landing Page",
@@ -169,7 +169,7 @@ export const MOCK_PROJECTS: Project[] = [
     id: "mock-5",
     name: "DigitalBrain - Urban Farming",
     description:
-      "Landing page edukasi teknik bertani perkotaan yang menyajikan konten penawaran secara ringkas dan menarik.\n\nHasil: [Hasil terukur, contoh: Informasi campaign tersampaikan dengan efektif]",
+      "Landing page edukasi teknik bertani perkotaan yang menyajikan konten penawaran secara ringkas dan menarik.",
     techStack: "Elementor, Custom Layout, Web Design",
     image: "/urban-farming.png",
     category: "Landing Page",
@@ -179,7 +179,7 @@ export const MOCK_PROJECTS: Project[] = [
     id: "mock-6",
     name: "Adsfa Elementor Template Kit",
     description:
-      "Desain template kit Elementor komersial yang dipublikasikan dan dijual untuk agensi di marketplace ThemeForest.\n\nCatatan: Produk template kit ThemeForest",
+      "Desain template kit Elementor komersial yang dipublikasikan dan dijual untuk agensi di marketplace ThemeForest.",
     techStack: "Elementor, Figma, ThemeForest",
     image: "/AdsFa.jpg",
     category: "Template Kit (ThemeForest)",
